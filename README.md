@@ -15,7 +15,7 @@ Every day I am building fantastic things together with amazing people in our Lex
 | 9        | Garage 3 | object-oriented programming, generic collections, interfaces, linq, input validation, and automated unit testing          | [:wavy_dash:](https://github.com/1x4x/9-walters-garage-3-generics)  |
 | 10        | Databases 1 | Primary key, secondary key, relations          | [:wavy_dash:](https://github.com/1x4x/10-databases/)  |
 | 11        | Databases 2 | databas med studenter          | [:wavy_dash:](https://github.com/1x4x/11-databases/)  |
-| 20        | x | WebAPI + EF + FluentAPI          | [:wavy_dash:](https://github.com/1x4x/20-webapi-ef-fluentapi/)  |
+| 20        | NamedayAPI | WebAPI + EF + FluentAPI          | [:wavy_dash:](https://github.com/1x4x/20-webapi-ef-fluentapi/)  |
 | 21        | MovieApi | ASP.NET Core + REST + EF          | [:wavy_dash:](https://github.com/1x4x/21-walter-movieapi/)  |
 
 <br>
