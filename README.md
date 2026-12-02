@@ -17,6 +17,8 @@ Every day I am building fantastic things together with amazing people in our Lex
 | 11        | Databases 2 | databas med studenter          | [:wavy_dash:](https://github.com/1x4x/11-databases/)  |
 | 20        | NamedayAPI | WebAPI + EF + FluentAPI          | [:wavy_dash:](https://github.com/1x4x/20-webapi-ef-fluentapi/)  |
 | 21        | MovieAPI | ASP.NET Core + REST + EF          | [:wavy_dash:](https://github.com/1x4x/21-walter-movieapi/)  |
+| 22        | Apartment Watch | BLAZOR + ASP.NET Core + REST + EF + JSON          | [:wavy_dash:](https://github.com/1x4x/22-walter-apartment-watch/)  |
+| 23        | Blazor | ASP.NET Core + REST + EF + JSON          | [:wavy_dash:](https://github.com/1x4x/22-walter-movieapi/)  |
 
 <br>
 <br>
