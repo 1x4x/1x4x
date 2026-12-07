@@ -19,6 +19,7 @@ Every day I am building fantastic things together with amazing people in our Lex
 | 21        | MovieAPI | ASP.NET Core + REST + EF          | [:wavy_dash:](https://github.com/1x4x/21-walter-movieapi/)  |
 | 22        | Apartment Watch | ASP.NET Core Blazor (.NET 10) + JSON          | [:wavy_dash:](https://github.com/1x4x/22-walter-apartment-watch/)  |
 | 23        | Blazor | ASP.NET Core + REST + EF + JSON          | [:wavy_dash:](https://github.com/1x4x/22-walter-movieapi/)  |
+| 24        | Walter C# Jobs | ASP.NET Core + Blazor + JSON          | [:wavy_dash:](https://github.com/1x4x/walter-csharp-jobs/)  |
 
 <br>
 <br>
