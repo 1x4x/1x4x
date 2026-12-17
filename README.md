@@ -24,7 +24,7 @@ Every day I am building fantastic things together with amazing people in our Lex
 | 26        | Deploy? | Make system production ready          | [:wavy_dash:](https://github.com/1x4x/26-make-system-production-ready)  |
 | 27        | SSO | SSO          | [:wavy_dash:](https://github.com/1x4x/27-sso)  |
 | 28        | jwt | jwt          | [:wavy_dash:](https://github.com/1x4x/28-jwt)  |
-| 29        | SignalR | 2-12345 persons can create economic budgets together by login in to this website and will see each others updates in the budget in real time(we use SignalR)          | [:wavy_dash:](https://github.com/1x4x/29-walter-budget-saas-signalr)  |
+| 29        | SignalR | 2-1337 persons can create economic budgets together by login in to this website and will see each others updates in the budget in real time(we use SignalR). OFC 1 person can also manage the budgets easily seeing all numbers beside each other making it easy to understand when seeing multiple budgets same time          | [:wavy_dash:](https://github.com/1x4x/29-walter-budget-saas-signalr)  |
 
 
 
