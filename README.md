@@ -26,7 +26,7 @@ Every day I am building fantastic things together with amazing people in our Lex
 | 28        | jwt | jwt          | [:wavy_dash:](https://github.com/1x4x/28-jwt)  |
 | 29        | SignalR | ∞ number of persons can create economic budgets together by logging in to this website and will see each others updates in the budget in real time          | [:wavy_dash:](https://github.com/1x4x/29-walter-budget-saas-signalr)  |
 | 30        | Dev / Prod  | Developer Code vs Production Code          | [:wavy_dash:](https://github.com/1x4x/30-developer-code-vs-production-code)  |
-| 31        |   |           | [:wavy_dash:]()  |
+| 31        |   | ASP.NET Core Identity (users, passwords, claims, roles, token)          | [:wavy_dash:]()  |
 
 
 
