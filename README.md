@@ -23,6 +23,8 @@ Every day I am building fantastic things together with amazing people in our Lex
 | 25        | C# developer code vs production code | C#          | [:wavy_dash:](https://github.com/1x4x/25-csharp-developercode-vs-productioncode)  |
 | 26        |  | Make system production ready          | [:wavy_dash:](https://github.com/1x4x/26-make-system-production-ready)  |
 | 27        |  | SSO          | [:wavy_dash:](https://github.com/1x4x/27-sso)  |
+| 28        |  | jwt          | [:wavy_dash:](https://github.com/1x4x/28-jwt)  |
+| 29        |  | SignalR          | [:wavy_dash:](https://github.com/1x4x/29-walter-budget-saas-signalr)  |
 
 
 
