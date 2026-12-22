@@ -1,69 +1,32 @@
-# Welcome, I'm a happy developer :first_quarter_moon_with_face:
-Every day I am building fantastic things together with amazing people in our Lexicon school class. I programmed for long time and embrace AI as one of the great inventions that it is
+# Walter · C# / .NET Systems Developer
 
+I build web applications and REST APIs with C# and ASP.NET Core. I'm looking for a **backend or full-stack .NET role** where I can work on data modeling, API design, and automated testing.
 
+## [Walter Bank](https://github.com/1x4x/WalterBank) · C# / ASP.NET Core / SQLite
 
+**What happens when 1,000 requests compete for 7,490 SEK?** I built a local banking simulation to test that question. Each request tried to transfer 10 fictional SEK. In a local integration test, 749 transfers succeeded, 251 were declined, and the two accounts still held exactly 10,000 SEK combined.
 
-# Throw an :eye: at what I have done in school so far<br>
-| Number | Excersise | Content | Övn | Demo |
-| --- | :--- | :--- | :--- | :--- |
-| 1-4      | E | EmployeeManager, LoopsAndStrings, Exceptions, Encapsulation     | [1](https://github.com/1x4x/1) [2](https://github.com/1x4x/2) [3](https://github.com/1x4x/3) [4](https://github.com/1x4x/4) |   [:wavy_dash:](https://github.com/1x4x/1-2-3-4-empmgr-flowctrl-errorh-encapsu) |
-| 5      | Garage 1 | array, object-oriented programming    | [:wavy_dash:](https://github.com/1x4x/1) |    [:wavy_dash:](https://github.com/1x4x/5-walters-garage-array) |
-| 6        | Garage 2 | list, object-oriented programming        | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/6-walters-garage-2-list)  |
-| 7        | linq | where, select, orderby, orderbydescending, count, take, distinct, any, all, firstordefault, lastordefault, singleordefault, groupby, sum, average, min, max         | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/7-linq)  |
-| 8        | Interface | shows multiple interfaces with different method signatures. demonstrates how one class can implement more than one interface and expose different behaviors         | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/8-interface)  |
-| 9        | Garage 3 | object-oriented programming, generic collections, interfaces, linq, input validation, and automated unit testing          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/9-walters-garage-3-generics)  |
-| 10        | Databases 1 | Primary key, secondary key, relations          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/10-databases/)  |
-| 11        | Databases 2 | databas med studenter          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/11-databases/)  |
-| 20        | NamedayAPI | WebAPI + EF + FluentAPI          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/20-webapi-ef-fluentapi/)  |
-| 21        | MovieAPI | ASP.NET Core + REST + EF          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/21-walter-movieapi/)  |
-| 22        | Apartment Watch | ASP.NET Core Blazor (.NET 10) + JSON          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/22-walter-apartment-watch/)  |
-| 23        | Blazor | ASP.NET Core + REST + EF + JSON          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/22-walter-movieapi/)  |
-| 24        | Walter C# Jobs | ASP.NET Core + Blazor + JSON          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/walter-csharp-jobs/)  |
-| 25        | C# developer code vs production code | C#          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/25-csharp-developercode-vs-productioncode)  |
-| 26        | Deploy? | Make system production ready          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/26-make-system-production-ready)  |
-| 27        | SSO | SSO          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/27-sso)  |
-| 28        | jwt | jwt          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/28-jwt)  |
-| 29        | SignalR | ∞ number of persons can create economic budgets together by logging in to this website and will see each others updates in the budget in real time          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/29-walter-budget-saas-signalr)  |
-| 30        | Dev / Prod  | Developer Code vs Production Code          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:](https://github.com/1x4x/30-developer-code-vs-production-code)  |
-| 31        |   | ASP.NET Core Identity (users, passwords, claims, roles, token)          | [:wavy_dash:](https://github.com/1x4x/1) | [:wavy_dash:]()  |
+The trickiest case was a retry after the account ran dry. The API checks for a previous receipt before checking the balance. Even after a restart, the caller gets the same receipt without a second debit.
 
+[View the dashboard](https://github.com/1x4x/WalterBank/blob/main/dashboard.png) · [Read the concurrency test](https://github.com/1x4x/WalterBank/blob/main/tests/check.mjs)
 
+## [Walter Budget](https://github.com/1x4x/29-walter-budget-saas-signalr)
 
-<br>
-<br>
+I built a shared budgeting app so households can track bills together in real time. Three everyday questions shaped the backend.
 
-# :trident: School practises (optional)<br>
-| :wavy_dash: | :wavy_dash: | :wavy_dash: |
-| --- | :--- | :--- |
-| 2000      | Product WebAPI      |   :wavy_dash: |
-| 2001      | HttpClient consuming my Product WebAPI      |    :wavy_dash: |
-| :wavy_dash:        | :wavy_dash:           | :wavy_dash:  |
+**What if two people edit the budget at once?** The server saves one field at a time and uses SignalR to notify connected browsers. Two people can edit different bills without overwriting each other's work. For the same field, the last write wins.
 
-<br>
-<br>
+**If rent goes up in June, what happens to May's report?** The first visit each month archives the previous budget as a read-only snapshot. May's report keeps the original rent.
 
-# :rainbow: Pet projects :first_quarter_moon_with_face:
-| :wavy_dash: | :wavy_dash: | :wavy_dash: |
-| --- | :--- | :--- |
-| walter-life      | :wavy_dash:      |   :wavy_dash: |
-| wst       | helping me stay in shape while in the education | [walter-super-trainer.walter.nu](https://walter-super-trainer.walter.nu) | 
-| :wavy_dash:      | :wavy_dash:      |   :wavy_dash: |
-| :wavy_dash:      | :wavy_dash:      |    :wavy_dash: |
- 
+**Who can change a budget?** Editors can update bills. Viewers have read-only access. The SignalR hub checks workspace permissions, and [HTTP integration tests](https://github.com/1x4x/29-walter-budget-saas-signalr/blob/main/tests/smoke.sh) cover workspace isolation, read-only sharing, and session revocation after a password change.
 
-<br>
-<br>
+## More projects
 
+| Project | What to look for |
+| --- | --- |
+| [Movie API](https://github.com/1x4x/21-walter-movieapi) | How I use **EF Core and SQLite** to model a movie library, query it with LINQ, and map results to REST responses. |
+| [Walter Jobs](https://github.com/1x4x/walter-csharp-jobs) | A **Blazor** app for finding .NET roles, filtering listings by skill or location, and tracking applications locally in JSON. |
 
-# :smiley_cat: Kattis [open.kattis.com](https://open.kattis.com/)<br>
-| :wavy_dash: | :wavy_dash: | :wavy_dash: |
-| --- | :--- | :--- |
-| 1000      | FizzBuzz      |   :wavy_dash: |
-| 1001      | MaximumNumber      |    :wavy_dash: |
-| 1002      | SortTwoNumbers      |    :wavy_dash: |
-| :wavy_dash:        | :wavy_dash:           | :wavy_dash:  |
+## Hiring for a .NET team?
 
-             
-<br>
-<br>
+[Share a role on GitHub](https://github.com/1x4x/1x4x/issues/new?title=.NET%20opportunity). A public job link and a few words about what your team is building are enough to start a conversation.
