@@ -4,6 +4,19 @@ I build APIs and web apps with **C#, ASP.NET Core, and SQL**. I’m looking for 
 
 [Banking simulation](#walter-bank) · [Shared budgets](#walter-budget) · [Job tracker](#walter-jobs) · [Get in touch](#get-in-touch)
 
+## Advanced C# in practice
+
+In [Walter Bank’s transfer endpoint](https://github.com/1x4x/WalterBank/blob/31278d17d7d5cc6f3b0a9100eb25d1abf2fe241b/Program.cs#L76-L119), I use pattern matching to reject invalid accounts and `await writer.WaitAsync(ct)` to queue competing writes. A request can wait for its turn without tying up a thread. Once inside the transaction, it checks for a previous receipt before checking the balance.
+
+| C# technique | How I use it |
+| --- | --- |
+| **Asynchronous programming** | A `Task` represents work in progress. A `Thread` executes code. I use `async`/`await` for I/O, `Task.WhenAll` to await independent operations together, and `ConfigureAwait(false)` in library code that can resume without the caller’s context. |
+| **Delegates and lambdas** | I pass a rule as a `Func<T, bool>` and a notification callback as an `Action<T>`. Lambdas keep short rules close to where they’re used. |
+| **Tuples, pattern matching and expression-bodied members** | I use tuple patterns to make business rules readable. For example, `bool CanPost => (Amount, IsFrozen) is (> 0, false);` captures two conditions in one property. |
+| **Discards** | When only success matters, `Guid.TryParse(input, out _)` makes it clear that the parsed value is intentionally unused. |
+| **Expression trees** | I use `Expression<Func<T, bool>>` when a LINQ provider needs to inspect a filter and translate it into SQL. A compiled delegate works when the data is already in memory. |
+| **Reflection** | I use reflection to inspect types, properties, and attributes at runtime. For frequent lookups, I prefer to cache the metadata instead of scanning on every request. |
+
 ## Walter Bank
 
 **What happens when 1,000 requests compete for 7,490 SEK?**
