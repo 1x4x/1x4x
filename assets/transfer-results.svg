@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" role="img" aria-labelledby="title">
+<title id="title">Walter Bank local test results. 749 transfers posted and 251 declined. One identical request posted and 49 returned the existing receipt.</title>
+<rect width="840" height="290" rx="18" fill="#101e1e"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f3faf9">
+<g transform="translate(30 38)">
+<text font-size="23" font-weight="bold">1,000 competing transfers</text>
+<rect y="20" width="780" height="21" rx="4" fill="#78c9c4"/>
+<rect y="20" width="584.22" height="21" rx="3" fill="#bcf598"/>
+<text y="74" font-size="21" fill="#bcf598">749 posted  ·  74.9%</text>
+<text x="780" y="74" text-anchor="end" font-size="21" fill="#8bdad5">251 declined  ·  25.1%</text>
+</g>
+<g transform="translate(30 173)">
+<text font-size="23" font-weight="bold">50 requests with the same key</text>
+<rect y="20" width="780" height="21" rx="4" fill="#78c9c4"/>
+<rect y="20" width="15.6" height="21" rx="3" fill="#bcf598"/>
+<text y="74" font-size="21" fill="#bcf598">1 posted  ·  2%</text>
+<text x="780" y="74" text-anchor="end" font-size="21" fill="#8bdad5">49 replays  ·  98%</text>
+</g>
+</g></svg>
