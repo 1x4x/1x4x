@@ -1,4 +1,6 @@
-# Walter · C# / a WCAG, GDPR competent .NET Systems Developer
+# Walter · C# / .NET Systems Developer
+
+WCAG, GDPR, LIGHTHOUSE
 
 I build APIs and web apps with **C#, ASP.NET Core, and SQL**. I’m looking for a **backend or full-stack .NET role** where I can work on data modeling, reliability, and automated testing. 
 
